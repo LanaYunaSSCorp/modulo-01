@@ -1,0 +1,42 @@
+// DESAFIOS
+
+// EX 09
+DEF VAR iNum1 AS INT NO-UNDO.
+DEF VAR iNum2 AS INT NO-UNDO.
+DEF VAR iNum3 AS INT NO-UNDO.
+DEF VAR iNum4 AS INT NO-UNDO.
+DEF VAR iNum5 AS INT NO-UNDO.
+DEF VAR iNum6 AS INT NO-UNDO.
+DEF VAR iNum7 AS INT NO-UNDO.
+DEF VAR iNum8 AS INT NO-UNDO.
+DEF VAR iNum9 AS INT NO-UNDO.
+DEF VAR iNum10 AS INT NO-UNDO.
+DEF VAR iMaior AS INT NO-UNDO.
+DEF VAR iCont AS INT NO-UNDO.
+
+
+UPDATE iNum1.
+UPDATE iNum2.
+UPDATE iNum3.
+UPDATE iNum4.
+UPDATE iNum5.
+UPDATE iNum6.
+UPDATE iNum7.
+UPDATE iNum8.
+UPDATE iNum9
+UPDATE iNum10.
+
+ASSIGN
+    iMaior = iNum1
+    .
+
+
+DO iCont = 2 TO 10
+    :
+    IF  iNum$iCont > iMaior THEN
+    DO:
+      iMaior = iNum$iCont
+    END.
+END.
+
+DISPLAY iMaior.
