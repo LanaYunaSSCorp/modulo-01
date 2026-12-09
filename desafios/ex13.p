@@ -16,18 +16,12 @@ ASSIGN
     iCedula[6] = 2  
     iCedula[7] = 1.
     
-ASSIGN iResultado = iSaque / 100.
-MESSAGE iSaque.                       // valores >= 50 arredonda p cima
-MESSAGE  iResultado.
-
-
 
 DO WHILE iSaque > 0:
     IF iSaque >= iCedula[iCont] THEN DO:    
-        ASSIGN iResultado = iSaque / iCedula[iCont].
+        ASSIGN iResultado = TRUNCATE(iSaque / iCedula[iCont], 0).
         MESSAGE SUBSTITUTE("&1 c‚dulas de &2", iResultado, iCedula[iCont]).
         ASSIGN iSaque  = iSaque MOD iCedula[iCont].
-        MESSAGE iSaque.
     END.
    
    ASSIGN iCont = iCont + 1.
